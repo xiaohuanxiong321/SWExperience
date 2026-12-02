@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Lesson02_ModelCheck/Lesson02_ModelCheck.csproj" Id="dc23dad9-df4b-448f-a40c-858b1b1cadd9" />
+  <Project Path="Lesson03_StepShot/Lesson03_StepShot.csproj" Id="dc9b4f2c-09f3-4cee-9351-fb960149c65b" />
+  <Project Path="Lesson04_DocInspector/Lesson04_DocInspector.csproj" Id="146282fc-db5f-495f-b722-93a2f1f576a7" />
+  <Project Path="Lesson_EnvCheck/Lesson01_EnvCheck.csproj" Id="27bb7b72-ba9b-453d-896b-92d52c63d590" />
+</Solution>
